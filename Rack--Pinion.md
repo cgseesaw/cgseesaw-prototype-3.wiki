@@ -1,0 +1,6 @@
+외부에 설치되어 이물질이 끼어도 동작 잘하는 랙 피니언 기어.  
+유지보수가 쉬운 구조.  
+  
+알프스를 오르내리는 Pilatus Cogwheel Railway 구조에서 생각해보자.  
+[![Video Label](https://img.youtube.com/vi/alkiBVZ3SQE/0.jpg)](https://www.youtube.com/watch?v=alkiBVZ3SQE)
+
