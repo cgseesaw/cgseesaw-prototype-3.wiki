@@ -7,4 +7,6 @@
 
 
 미국 cog wheel 보니 랙이 그냥 체인으로 되어 있는 구조. 이것도 괜찮은거 같다.
-이 비디오: https://www.youtube.com/watch?v=HiiYli7ew4o
+이 비디오: https://www.youtube.com/watch?v=HiiYli7ew4o  
+
+![](https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.okthepk.ca%2FpublicArchive%2F00rackSystems%2Fracks.htm&psig=AOvVaw3Ld6y_qDHGLUcUyti3KwQU&ust=1578054962621000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjWoIL35OYCFQAAAAAdAAAAABAD)
