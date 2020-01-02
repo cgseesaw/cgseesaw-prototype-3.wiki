@@ -19,3 +19,10 @@ https://www.wikiwand.com/en/Rack_railway
 
 어차피 만들어 쓸거면 roller-pinion 구조가 가장 괜찮아 보인다.  
 이물질에도 강하고 잘 동작한다는데 디자인 formula가 필요하다.  
+
+https://www.youtube.com/watch?v=r7eihLE7QZU
+
+랙 - 피니언이나 롤러 - 피니어은 볼스크루에 비해 이물질에 훨씬 강해 커버가 거의 필요없고  
+힘전달 효율도 8-90프로인 볼 스크루에 비해 99프로로 잘 전달된다.  
+
+하지만 MA(mechnical Advantage 면에서는 ) 더 떨어져 보인다. 
