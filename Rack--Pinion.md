@@ -4,6 +4,7 @@
 알프스를 오르내리는 Pilatus Cogwheel Railway 구조에서 생각해보자.  
 [![Video Label](https://img.youtube.com/vi/alkiBVZ3SQE/0.jpg)](https://www.youtube.com/watch?v=alkiBVZ3SQE)
 
-https://www.youtube.com/watch?v=HiiYli7ew4o
+
 
 미국 cog wheel 보니 랙이 그냥 체인으로 되어 있는 구조. 이것도 괜찮은거 같다.
+이 비디오: https://www.youtube.com/watch?v=HiiYli7ew4o
