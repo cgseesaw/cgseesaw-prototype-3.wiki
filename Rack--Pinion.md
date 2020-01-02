@@ -9,4 +9,10 @@
 미국 cog wheel 보니 랙이 그냥 체인으로 되어 있는 구조. 이것도 괜찮은거 같다.
 이 비디오: https://www.youtube.com/watch?v=HiiYli7ew4o  
 
-![](http://www.okthepk.ca/publicArchive/00rackSystems/images/marsh.jpg)
+![](http://www.okthepk.ca/publicArchive/00rackSystems/images/marsh.jpg)  
+
+  
+rack railway 관련 링크  
+https://www.wikiwand.com/en/Rack_railway  
+
+동영상을 보니 요즘에는 케이블 구조 기차들이 산오르는데 더저렴해서 거의다 바뀌었다고. 좋아서 쓴게 아니네.
